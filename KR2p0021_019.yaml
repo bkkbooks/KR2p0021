@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR2p0021/tls/v1/juan/19
+seq: 19
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 十八見而知之智也知而安之仁也安而行之義也行而敬之禮也仁義禮所由生也四行之所和也和則同同則善十九顏色容貌溫變也以其中心與人交悅也中心悅旃遷於兄弟戚也戚而信之親也親而篤之愛也愛父其繼愛人仁也
+  hash: sha256:31a1dc22b3556613d9fa347855325ccebb8ba931cad534a061186669a4296552
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0021_GD-ch_018-1a.1-h}
+  - {type: 'tls:head', offset: 45, content: '', id: KR2p0021_tls_019-1a.3-h}
+metadata:
+  title: 郭店楚簡
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0021.xml
+hash: sha256:71c934af3f396d3e0d828d6cd054a809b0de933851952b252622bdc6415465af

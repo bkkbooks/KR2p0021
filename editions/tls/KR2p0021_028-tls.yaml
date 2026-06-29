@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0021/tls/v1/juan/28
+seq: 28
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二十八聞道而畏者好義者也聞道而恭者好禮者也聞道而樂者好德者也
+  hash: sha256:bccc3400513e52638d7c7b1b70c52ddbcc94914a6de61e7fa1394bdc72f90bcd
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0021_tls_028-1a.3-h}
+metadata:
+  title: 郭店楚簡
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0021.xml
+hash: sha256:d014e7cc4401587b7cff7c4bd67ab56978f97b53e3d3fc3e1663e45f9fb58fd8

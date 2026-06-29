@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0021/tls/v1/juan/17
+seq: 17
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 十七聞君子道聰也聞而知之聖也聖人知天道也知而行之義也行之而時德也見賢人明也見而知之智也知而安之仁也安而敬之禮也聖知禮樂之所由生也五行之所和也和則樂樂則有德有德則邦家興文王之見也如此文王在上於昭于天此之謂也
+  hash: sha256:9fa8a5562f4b450b25199fee28805921a5f719cbd266a9895726decaf1f65b00
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0021_tls_017-1a.3-h}
+metadata:
+  title: 郭店楚簡
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0021.xml
+hash: sha256:9cfe31a2deaef6adc35ac5d0e23dffe910372dc3ada839c3812c4779701e49b5

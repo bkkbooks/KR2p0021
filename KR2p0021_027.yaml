@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0021/tls/v1/juan/27
+seq: 27
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二十七大施諸其人天也其人施諸人狎也聞道而悅者好仁者也
+  hash: sha256:504f820aefd432a1d0d4a6aaa290f39b40dc7f576f7e80e6452a7a40fe3f0fdb
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0021_tls_027-1a.3-h}
+metadata:
+  title: 郭店楚簡
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0021.xml
+hash: sha256:b208c183ba12f6f029ecba8294a1c43c913c381bc74b28f1cd03bfcfd21f29a3

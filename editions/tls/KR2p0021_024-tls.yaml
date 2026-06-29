@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0021/tls/v1/juan/24
+seq: 24
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二十四君子集大成能進之為君子弗能進也各止於其里大而晏者能有取焉小而軫者能有取焉胥儢儢達諸君子道謂之賢君子知而舉之謂之尊賢知而事之謂之尊賢者也前王公之尊賢者也後士之尊賢者也
+  hash: sha256:74b59d983e7610a4e0cf65a78833be537b3461d9188aab7ea29c0c2da0effbf7
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0021_tls_024-1a.3-h}
+metadata:
+  title: 郭店楚簡
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0021.xml
+hash: sha256:7b15e6ef2e8daf36a588132d9ad66a9745f1e804274091a478b378108c23af36

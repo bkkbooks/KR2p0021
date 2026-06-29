@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0021/tls/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 六智之思也長長則得得則不忘不忘則明明則見賢人見賢人則玉色玉色則形形則智
+  hash: sha256:4071c0b51414f76302e01df22d4e94edab94687bf0a675a64df2a3d4c3c83011
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0021_tls_006-1a.3-h}
+metadata:
+  title: 郭店楚簡
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0021.xml
+hash: sha256:2632abb5ae02a68688e3f25da9b990a45b52ed2c3109e81ff454c9049df97c24

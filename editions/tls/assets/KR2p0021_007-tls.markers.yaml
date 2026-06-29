@@ -1,0 +1,30 @@
+canonical_identifier: bkk:krp/KR2p0021/tls/v1/markers/7
+seq: 7
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR2p0021_tls_007-1a.1}
+  - {type: xml-element, offset: 0, content: '', id: KR2p0021_tls_007-bkkxmlele1, name: p, role: close}
+  - {type: xml-element, offset: 1, content: '', id: KR2p0021_tls_007-bkkxmlele2, name: p, role: open}
+  - {type: 'tls:seg', offset: 1, content: '', id: KR2p0021_tls_007-1a.3}
+  - {type: 'tls:seg', offset: 1, content: '', id: KR2p0021_tls_007-1a.4}
+  - {type: punctuation, offset: 6, content: ，, id: KR2p0021_tls_007-bkkpn1}
+  - {type: 'tls:seg', offset: 6, content: '', id: KR2p0021_tls_007-1a.5}
+  - {type: punctuation, offset: 9, content: ，, id: KR2p0021_tls_007-bkkpn2}
+  - {type: 'tls:seg', offset: 9, content: '', id: KR2p0021_tls_007-1a.6}
+  - {type: punctuation, offset: 13, content: ，, id: KR2p0021_tls_007-bkkpn3}
+  - {type: 'tls:seg', offset: 13, content: '', id: KR2p0021_tls_007-1a.7}
+  - {type: punctuation, offset: 17, content: ，, id: KR2p0021_tls_007-bkkpn4}
+  - {type: 'tls:seg', offset: 17, content: '', id: KR2p0021_tls_007-1a.8}
+  - {type: punctuation, offset: 23, content: ，, id: KR2p0021_tls_007-bkkpn5}
+  - {type: 'tls:seg', offset: 23, content: '', id: KR2p0021_tls_007-1a.9}
+  - {type: 'tls:seg', offset: 27, content: '', id: KR2p0021_tls_007-1a.10}
+  - {type: punctuation, offset: 30, content: ，, id: KR2p0021_tls_007-bkkpn6}
+  - {type: 'tls:seg', offset: 30, content: '', id: KR2p0021_tls_007-1a.11}
+  - {type: punctuation, offset: 34, content: ，, id: KR2p0021_tls_007-bkkpn7}
+  - {type: 'tls:seg', offset: 34, content: '', id: KR2p0021_tls_007-1a.12}
+  - {type: punctuation, offset: 37, content: 。, id: KR2p0021_tls_007-bkkpn8}
+  - {type: xml-element, offset: 37, content: '', id: KR2p0021_tls_007-bkkxmlele3, name: p, role: close}
+  - {type: xml-element, offset: 37, content: '', id: KR2p0021_tls_007-bkkxmlele4, name: p, role: open}
+  back: []
+hash: sha256:ecc2aa681a1e7b049c2afcff57e6afaf0369a81ab51d7a76a9085c74a88c25c1

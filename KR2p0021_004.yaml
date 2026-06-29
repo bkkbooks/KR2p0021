@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0021/tls/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 四不仁思不能清不智思不能長不仁不智未見君子憂心不能惙惙既見君子心不能悅亦既見之亦既覯之我心則悅此之謂也不仁思不能清不聖思不能輕不仁不聖未見君子憂心不能忡忡既見君子心不能降
+  hash: sha256:b4924f5e3e222ada767c21c08866d33cef4432041f343653cdab5ca7ad91c357
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0021_tls_004-1a.3-h}
+metadata:
+  title: 郭店楚簡
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0021.xml
+hash: sha256:2bcdc67ecd22897c1b2097ef5dd178226d92e138145881766ee9affa68eda82f

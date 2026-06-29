@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0021/tls/v1/juan/23
+seq: 23
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二十三簡之為言猶間也大而晏者也匿之為言也猶匿匿也小而軫者也簡義之方也匿仁之方也強義之方也柔仁之方也不強不梂不剛不柔此之謂也
+  hash: sha256:7e160fd27b07fe95ea5f74225e43475c7be4f548c0d161091a3146e09ea80e9c
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0021_tls_023-1a.3-h}
+metadata:
+  title: 郭店楚簡
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0021.xml
+hash: sha256:46331fc88954ae8ad3ccafe6ff9e55c4d640a7c4576e77c13cb47325e0624d91

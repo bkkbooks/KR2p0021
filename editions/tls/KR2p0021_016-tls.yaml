@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0021/tls/v1/juan/16
+seq: 16
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 十六見而知之智也聞而知之聖也明明智也虩虩聖也明明在下虩虩在上此之謂也
+  hash: sha256:1d6c8dfbaee6cdd74a2ef250d25fa65c0399da817b3c790388ad74824e0328a7
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0021_tls_016-1a.1-h}
+metadata:
+  title: 郭店楚簡
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0021.xml
+hash: sha256:53149c15651936a5910977551d615b7fd65922e1e733107c54fb82b48179d7be

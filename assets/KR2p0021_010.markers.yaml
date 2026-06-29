@@ -1,0 +1,31 @@
+canonical_identifier: bkk:krp/KR2p0021/bkk/v1/markers/10
+seq: 10
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR2p0021_tls_010-1a.1}
+  - {type: xml-element, offset: 0, content: '', id: KR2p0021_tls_010-bkkxmlele1, name: p, role: close}
+  - {type: xml-element, offset: 1, content: '', id: KR2p0021_tls_010-bkkxmlele2, name: p, role: open}
+  - {type: 'tls:seg', offset: 1, content: '', id: KR2p0021_tls_010-1a.3}
+  - {type: 'tls:seg', offset: 1, content: '', id: KR2p0021_tls_010-1a.4}
+  - {type: punctuation, offset: 7, content: ，, id: KR2p0021_tls_010-bkkpn1}
+  - {type: 'tls:seg', offset: 7, content: '', id: KR2p0021_tls_010-1a.5}
+  - {type: punctuation, offset: 10, content: ，, id: KR2p0021_tls_010-bkkpn2}
+  - {type: 'tls:seg', offset: 10, content: '', id: KR2p0021_tls_010-1a.6}
+  - {type: punctuation, offset: 14, content: 。, id: KR2p0021_tls_010-bkkpn3}
+  - {type: 'tls:seg', offset: 14, content: '', id: KR2p0021_tls_010-1a.7}
+  - {type: punctuation, offset: 20, content: ，, id: KR2p0021_tls_010-bkkpn4}
+  - {type: 'tls:seg', offset: 20, content: '', id: KR2p0021_tls_010-1a.8}
+  - {type: punctuation, offset: 23, content: ，, id: KR2p0021_tls_010-bkkpn5}
+  - {type: 'tls:seg', offset: 23, content: '', id: KR2p0021_tls_010-1a.9}
+  - {type: punctuation, offset: 27, content: 。, id: KR2p0021_tls_010-bkkpn6}
+  - {type: 'tls:seg', offset: 27, content: '', id: KR2p0021_tls_010-2a.1}
+  - {type: 'tls:seg', offset: 27, content: '', id: KR2p0021_tls_010-2a.2}
+  - {type: punctuation, offset: 29, content: ，, id: KR2p0021_tls_010-bkkpn7}
+  - {type: punctuation, offset: 33, content: ，, id: KR2p0021_tls_010-bkkpn8}
+  - {type: 'tls:seg', offset: 33, content: '', id: KR2p0021_tls_010-2a.3}
+  - {type: punctuation, offset: 37, content: 。, id: KR2p0021_tls_010-bkkpn9}
+  - {type: xml-element, offset: 37, content: '', id: KR2p0021_tls_010-bkkxmlele3, name: p, role: close}
+  - {type: xml-element, offset: 37, content: '', id: KR2p0021_tls_010-bkkxmlele4, name: p, role: open}
+  back: []
+hash: sha256:b929b2d5906ada9805611bf84be272778f17a6b4b2cfe91f270d39dc46fe6ad0

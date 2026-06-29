@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR2p0021/tls/v1/juan/15
+seq: 15
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 十四不遠不敬不敬不嚴不嚴不尊不尊不恭不恭亡禮十五未嘗聞君子道謂之不聰未嘗見賢人謂之不明聞君子道而不知其君子道也謂之不聖見賢人而不知其有德也謂之不智
+  hash: sha256:e0025399efea121aee7a9dd19c529298668e54570e3f10baaa822e4a518455b6
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0021_GD-ch_014-1a.1-h}
+  - {type: 'tls:head', offset: 22, content: '', id: KR2p0021_GD-ch_015-1a.1-h}
+metadata:
+  title: 郭店楚簡
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0021.xml
+hash: sha256:26d06b9ccd7917e02a4d74c0411e89f651eb1d8d472ec7ad4935deede3c59e50

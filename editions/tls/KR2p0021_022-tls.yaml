@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0021/tls/v1/juan/22
+seq: 22
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二十二不簡不行不匿不察於道有大罪而大誅之簡也有小罪而赦之匿也有大罪而弗大誅也不行也不察於道也
+  hash: sha256:967afe9f4e368c74e4a415d7e4e1276171f1c438f2fea69ac18341f5bf328bbf
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0021_tls_022-1a.3-h}
+metadata:
+  title: 郭店楚簡
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0021.xml
+hash: sha256:6195aea83988790310f990fc13382b84604e8f41b33cf47cb8e605060b056a86

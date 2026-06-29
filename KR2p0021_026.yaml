@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0021/tls/v1/juan/26
+seq: 26
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二十六目而知之謂之進之喻而知之謂之進之譬而知之謂之進之幾而知之天也上帝臨汝毋二爾心此之謂也
+  hash: sha256:636c12b901f1d58f5102bb076f9f11293c8b4e3e0af03a31639d5600afd4fd5b
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0021_tls_026-1a.3-h}
+metadata:
+  title: 郭店楚簡
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0021.xml
+hash: sha256:666b69dbaf5e8a36d64dac510a0ac1cdf77785ee59bc0c4efc209e00767bf29f
