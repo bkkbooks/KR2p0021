@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 三五行皆形于內而時行之謂之君子士有志於君子道謂之志士善弗為亡欣德弗志不成智弗思不得思不清不察思不長不得思不輕不形不形不安不安不樂不樂亡德
-  hash: sha256:db94d1e62c1d6a450fe12dfb5ecf4b456589f6d66f8f1bda82b7279a6932d3c4
+  text: 三五行皆形于內而時行之謂之君子士有志於君子道謂之志士善弗為亡忻德弗志不成智弗思不得思不清不察思不長不得思不輕不形不形不安不安不樂不樂亡德
+  hash: sha256:e4a6b9f6fe13899775683acae3097e9918c29222e22106451527ca0e7eb71ee3
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR2p0021_tls_003-1a.3-h}
 metadata:
@@ -15,4 +15,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR2p0021.xml
-hash: sha256:673d50d9e2681fe734e9a457eba95438574f92dd702a585d9e6bb90098b8ab71
+hash: sha256:bba053b6e694c8d08895df9aedebd7af6c95b01de03bcdb1ae1b57cde25a7236

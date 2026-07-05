@@ -19,7 +19,6 @@ markers:
   - {type: xml-element, offset: 26, content: '', id: KR2p0021_tls_003-bkkxmlele4, name: p, role: open}
   - {type: 'tls:seg', offset: 26, content: '', id: KR2p0021_tls_003-2a.1}
   - {type: 'tls:seg', offset: 26, content: '', id: KR2p0021_tls_003-2a.2}
-  - {type: substitution, offset: 30, original: 忻, replacement: 欣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3529}}
   - {type: punctuation, offset: 31, content: ，, id: KR2p0021_tls_003-bkkpn4}
   - {type: 'tls:seg', offset: 31, content: '', id: KR2p0021_tls_003-2a.3}
   - {type: punctuation, offset: 36, content: ，, id: KR2p0021_tls_003-bkkpn5}
@@ -43,4 +42,4 @@ markers:
   - {type: xml-element, offset: 68, content: '', id: KR2p0021_tls_003-bkkxmlele7, name: p, role: close}
   - {type: xml-element, offset: 68, content: '', id: KR2p0021_tls_003-bkkxmlele8, name: p, role: open}
   back: []
-hash: sha256:43b9f9c787b67ad04b443ca101bc6da9cc12997d3057ea4095717285d2a59814
+hash: sha256:d8239f0909695162e9e7e15ab0d53a1646562553b1c0c0169f5739e42dec33a3
